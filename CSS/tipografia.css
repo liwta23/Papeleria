@@ -1,0 +1,8 @@
+@font-face {
+    font-family:'My font' ;
+    src: url('../Fonts/watermelon_sugar_3/Watermelon\ Sugar.ttf');
+}
+
+.fuente{
+    font-family: My font;
+}
